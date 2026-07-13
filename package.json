@@ -1,0 +1,35 @@
+{
+  "name": "kscript",
+  "displayName": "KScript",
+  "description": "Support for the KScript programming language.",
+  "version": "0.1.0",
+  "publisher": "kscript",
+  "icon": "images/ks.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "kscript",
+        "aliases": [
+          "KScript"
+        ],
+        "extensions": [
+          ".ks"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "kscript",
+        "scopeName": "source.ks",
+        "path": "./syntaxes/kscript.tmLanguage.json"
+      }
+    ]
+  }
+}
